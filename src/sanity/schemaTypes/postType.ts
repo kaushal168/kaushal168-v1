@@ -37,7 +37,7 @@ export const postType = defineType({
       name: 'body',
       title: 'Body',
       type: 'array',
-      of: [{ type: 'block' }], // Enables the rich text editor
+      of: [{ type: 'block' }, { type: 'image', options: { hotspot: true } }], // Enables rich text & images
     }),
   ],
 })

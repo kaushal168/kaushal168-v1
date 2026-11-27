@@ -21,7 +21,7 @@ const itemVariants: Variants = {
 
 export function HeroBento() {
   return (
-    <section className="max-w-6xl mx-auto p-4 md:p-8 pt-20 font-heading">
+    <section id="about" className="max-w-6xl mx-auto p-4 md:p-8 pt-20 scroll-mt-24 font-heading">
       <motion.div
         variants={containerVariants}
         initial="hidden"
@@ -33,7 +33,7 @@ export function HeroBento() {
           variants={itemVariants}
           className="col-span-1 md:col-span-2 md:row-span-2 rounded-3xl bg-card text-card-foreground shadow-sm p-6 md:p-8 flex flex-col justify-end border border-border"
         >
-          <div className="relative w-20 h-20 rounded-full overflow-hidden mb-6 border-2 border-border shadow-md bg-muted">
+          <div className="relative w-20 h-20 shrink-0 rounded-full overflow-hidden mb-6 border-2 border-border shadow-md bg-muted">
             <Image 
               src="/images/profile.jpg" 
               alt="Kaushal Baid"
@@ -44,7 +44,7 @@ export function HeroBento() {
           </div>
 
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-bold tracking-tight mb-4 text-balance">
-            Hi, I'm Kaushal Baid.
+            Hi, I&apos;m Kaushal Baid.
           </h1>
           <p className="text-muted-foreground text-base md:text-lg leading-relaxed">
             Building the scalable, invisible engines that power modern, high-performance applications.

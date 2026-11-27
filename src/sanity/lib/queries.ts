@@ -13,5 +13,6 @@ export const postBySlugQuery = groq`*[_type == "post" && slug.current == $slug][
   _id,
   title,
   publishedAt,
+  excerpt,
   body
 }`;

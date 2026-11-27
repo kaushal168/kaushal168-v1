@@ -91,7 +91,7 @@ export function Timeline() {
   const lineHeight = useTransform(smoothProgress, [0, 1], ["0%", "100%"]);
 
   return (
-    <section id="experience" className="max-w-4xl mx-auto p-4 md:p-8 py-20 font-heading">
+    <section id="experience" className="max-w-4xl mx-auto p-4 md:p-8 py-20 scroll-mt-24 font-heading">
       <div className="mb-16">
         <h2 className="text-3xl font-bold mb-4 text-foreground flex items-center gap-2">
           The Journey

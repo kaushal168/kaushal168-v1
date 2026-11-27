@@ -51,7 +51,16 @@ export function Header() {
             ))}
           </ul>
           
-          <div className="flex items-center gap-4 border-l border-border pl-6">
+          <div className="flex items-center gap-3 border-l border-border pl-6">
+            <button
+              type="button"
+              onClick={() => window.dispatchEvent(new Event("open-command-palette"))}
+              className="hidden lg:inline-flex items-center gap-1.5 px-2.5 py-2 rounded-lg bg-muted text-muted-foreground hover:text-accent hover:bg-muted/80 transition-all border border-border shadow-sm text-xs font-mono cursor-pointer"
+              aria-label="Open Command Palette"
+              title="Command Palette (⌘K / Ctrl+K)"
+            >
+              <span>⌘K</span>
+            </button>
             <ThemeToggle />
             <a 
               href="/resume.pdf" 
@@ -71,6 +80,7 @@ export function Header() {
             onClick={() => setIsOpen(!isOpen)}
             className="p-2 text-foreground focus:outline-none"
             aria-label="Toggle Menu"
+            aria-expanded={isOpen}
           >
             {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
@@ -85,7 +95,7 @@ export function Header() {
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: "100%" }}
             transition={{ type: "spring", bounce: 0, duration: 0.4 }}
-            className="fixed inset-0 h-screen w-full bg-background/95 backdrop-blur-xl z-40 flex flex-col items-center justify-center"
+            className="fixed inset-0 h-screen w-full bg-background backdrop-blur-xl z-40 flex flex-col items-center justify-center"
           >
             <nav className="flex flex-col items-center gap-8">
               <ul className="flex flex-col items-center gap-8 text-lg font-medium text-foreground">

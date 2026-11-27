@@ -1,7 +1,7 @@
 import { Projects } from "@/components/sections/Projects";
 
 export const metadata = {
-  title: "Projects | Kaushal Baid",
+  title: "Projects",
   description: "A comprehensive list of my software engineering projects.",
 };
 

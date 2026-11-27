@@ -6,12 +6,23 @@ export function ViewCounter() {
   const [views, setViews] = useState<number | null>(null);
 
   useEffect(() => {
-    fetch("/api/views", { method: "POST" })
-      .then((res) => res.json())
-      .then((data) => {
-        if (data.views) setViews(data.views);
+    const controller = new AbortController();
+
+    fetch("/api/views", { method: "POST", signal: controller.signal })
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
       })
-      .catch((err) => console.error("View counter error:", err));
+      .then((data) => {
+        if (typeof data.views === "number") setViews(data.views);
+      })
+      .catch((err) => {
+        if (err.name !== "AbortError") {
+          console.error("View counter error:", err);
+        }
+      });
+
+    return () => controller.abort();
   }, []);
 
   if (views === null) return null;
