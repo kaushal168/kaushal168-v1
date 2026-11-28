@@ -37,6 +37,7 @@ export function CommandPalette() {
   const [copiedEmail, setCopiedEmail] = useState(false);
 
   const inputRef = useRef<HTMLInputElement>(null);
+  const itemRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const router = useRouter();
   const { resolvedTheme, setTheme } = useTheme();
 
@@ -218,6 +219,11 @@ export function CommandPalette() {
   const safeActiveIndex =
     filteredItems.length > 0 ? Math.min(activeIndex, filteredItems.length - 1) : 0;
 
+  useEffect(() => {
+    if (!open) return;
+    itemRefs.current[safeActiveIndex]?.scrollIntoView({ block: "nearest" });
+  }, [open, safeActiveIndex]);
+
   const handleInputKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
     if (filteredItems.length === 0) return;
 
@@ -295,6 +301,9 @@ export function CommandPalette() {
                         </div>
                       )}
                       <button
+                        ref={(el) => {
+                          itemRefs.current[idx] = el;
+                        }}
                         type="button"
                         onMouseEnter={() => setActiveIndex(idx)}
                         onClick={item.onSelect}
