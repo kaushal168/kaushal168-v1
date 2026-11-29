@@ -4,4 +4,18 @@ import type {StructureResolver} from 'sanity/structure'
 export const structure: StructureResolver = (S) =>
   S.list()
     .title('Content')
-    .items(S.documentTypeListItems())
+    .items([
+      S.listItem()
+        .title('Resume / CV')
+        .id('resume')
+        .child(
+          S.document()
+            .schemaType('resume')
+            .documentId('resume')
+            .title('Resume / CV')
+        ),
+      S.divider(),
+      ...S.documentTypeListItems().filter(
+        (listItem) => listItem.getId() !== 'resume'
+      ),
+    ])

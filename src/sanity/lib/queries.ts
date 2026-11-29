@@ -16,3 +16,10 @@ export const postBySlugQuery = groq`*[_type == "post" && slug.current == $slug][
   excerpt,
   body
 }`;
+
+export const resumeQuery = groq`*[_type == "resume"] | order(_updatedAt desc)[0] {
+  title,
+  "url": file.asset->url,
+  "originalFilename": file.asset->originalFilename,
+  _updatedAt
+}`;

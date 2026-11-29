@@ -186,7 +186,7 @@ export function CommandPalette() {
         keywords: "resume cv pdf download",
         icon: <FileText className="w-4 h-4" />,
         onSelect: () => {
-          window.open("/resume.pdf", "_blank", "noopener,noreferrer");
+          window.open("/resume", "_blank", "noopener,noreferrer");
           closePalette();
         },
       },

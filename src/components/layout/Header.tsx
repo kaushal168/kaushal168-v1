@@ -63,7 +63,7 @@ export function Header() {
             </button>
             <ThemeToggle />
             <a 
-              href="/resume.pdf" 
+              href="/resume" 
               target="_blank" 
               rel="noopener noreferrer"
               className="px-4 py-2 text-sm font-medium text-accent border border-accent rounded-md hover:bg-accent/10 transition-colors"
@@ -113,7 +113,7 @@ export function Header() {
                 ))}
               </ul>
               <a 
-                href="/resume.pdf" 
+                href="/resume" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 onClick={() => setIsOpen(false)}
