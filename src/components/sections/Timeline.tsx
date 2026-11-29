@@ -7,26 +7,26 @@ import { useRef } from "react";
 const timelineData = [
   {
     id: 1,
-    year: "2026 — Autonomous Systems & Agentic Architecture",
-    title: "Building Context-Aware AI Systems",
+    year: "2026 — Autonomous Systems & Agentic Engineering",
+    title: "Shipping Production-Safe Code with Agent Harnesses",
     description: [
-      "Architecting a multi-agent VS Code development environment that autonomously translates Jira user stories into production-ready code.",
-      "The workflow orchestrates four specialized LLM sub-agents via markdown handoffs to manage end-to-end implementation blueprinting, code generation, and rigorous auditing against initial requirements.",
-      "Earned advanced credentials in Generative AI (DeepLearning.AI) and Model Context Protocol (Anthropic)."
+      "Built a disciplined multi-agent engineering workflow using GitHub Copilot agent harnesses and structured prompting to drive end-to-end feature delivery, legacy refactoring, and automated testing 40% faster.",
+      "Designed strict verification guardrails so every line of agent-authored code ships production-safe, maintaining zero production defects while autonomous workflows remediate code vulnerabilities and LLM security findings.",
+      "Completed advanced certifications in Generative AI with LLMs (DeepLearning.AI & AWS) and Model Context Protocol: Advanced Topics (Anthropic Education)."
     ],
-    tags: ["Agentic AI", "Prompt Engineering", "Python"],
+    tags: ["Agent Harnesses", "GitHub Copilot", "Prompt Engineering", "MCP", "DevSecOps"],
     icon: <Bot className="w-5 h-5" />,
   },
   {
     id: 2,
     year: "August 2024 to Present — Backend Engineering & Release Leadership",
-    title: "Software Engineer — Wells Fargo",
+    title: "Software Engineer (Previously Program Associate) - Wells Fargo",
     description: [
-      "Modernizing the Commercial Cards domain into scalable Java 17 and Spring Boot microservices, alongside high-throughput event streaming via Apache Kafka and IBM MQ.",
-      "Engineered custom GitHub Copilot sub-agents to generate UI test case workflows, ensuring production resiliency.",
-      "Lead end-to-end production deployments, coordinating cross-functional rollouts and ensuring zero-downtime releases on OpenShift."
+      "Modernizing the Commercial Cards and ACH systems into containerized, resilient Java 21 and Spring Boot 4 microservices on OpenShift, consistently shipping production-safe code across high-stakes payment workflows.",
+      "Architected low-latency event streaming with Apache Kafka and IBM MQ to decouple legacy mainframes, guaranteeing zero message loss and eventual consistency at high volume.",
+      "Eliminated manual system updates with fault-tolerant Kubernetes batch job pipelines orchestrated via Autosys (99.9% success rate), and owned zero-downtime production deployments across cross-functional teams."
     ],
-    tags: ["Java 17", "Spring Boot", "Apache Kafka", "OpenShift", "Kubernetes", "Copilot"],
+    tags: ["Java 21", "Spring Boot 4", "Apache Kafka", "IBM MQ", "OpenShift", "Kubernetes"],
     icon: <Server className="w-5 h-5" />,
   },
   {
@@ -41,11 +41,11 @@ const timelineData = [
   },
   {
     id: 4,
-    year: "August 2023 to April 2024 — Campus Leadership",
+    year: "May 2023 to April 2024 — Campus Leadership",
     title: "President of Literary Circle & Vice President of QuizInc",
     description: [
       "Spearheaded TEDx and the university's largest literary festival, leading a cross-functional team of 50+ members.",
-      "Directed content strategy and logistics for numerous competitive quizzes and large-scale university events."
+      "Directed content strategy and logistics for 10+ competitive quizzing events and large-scale university events."
     ],
     tags: ["Leadership", "Event Management", "Strategy"],
     icon: <Users className="w-5 h-5" />,
@@ -56,7 +56,7 @@ const timelineData = [
     title: "Intern Analyst — Wells Fargo",
     description: [
       "Engineered a Long Short-Term Memory (LSTM) neural network in Python to automate customer liquidity forecasting.",
-      "Delivered 95% predictive accuracy across millions of records, reducing manual ETL processing efforts by 40%."
+      "Delivered 95% predictive accuracy on production data across millions of records, reducing manual ETL effort by 40%."
     ],
     tags: ["Python", "LSTM", "Machine Learning", "ETL"],
     icon: <Code className="w-5 h-5" />,
@@ -67,9 +67,9 @@ const timelineData = [
     title: "The Engineering Genesis",
     description: [
       "Began my undergraduate journey with a rigorous focus on first-principles software design, algorithms, data structures, and low-level architecture.",
-      "Started competitive programming and actively participated in contests on platforms like CodeChef and Codeforces to build strong algorithmic foundations."
+      "Started competitive programming and actively participated in contests on platforms like CodeChef, Codeforces and Leetcode to build strong algorithmic foundations."
     ],
-    tags: ["Competitive Programming", "Data Structures", "Algorithms", "C++"],
+    tags: ["Competitive Programming", "Data Structures", "Algorithms", "C++", "Python"],
     icon: <Trophy className="w-5 h-5" />,
   },
 ];
