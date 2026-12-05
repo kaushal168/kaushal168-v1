@@ -14,12 +14,27 @@ const lora = Lora({ subsets: ["latin"], variable: "--font-lora" });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://kaushalbaid.vercel.app"),
+  alternates: {
+    canonical: "/",
+  },
   title: {
     default: "Kaushal Baid | Software Engineer",
     template: "%s | Kaushal Baid",
   },
   description:
     "Software Engineer based in Hyderabad, India. Building scalable Java & Spring Boot microservices, event-driven systems, and agentic AI workflows.",
+  authors: [{ name: "Kaushal Baid", url: "https://kaushalbaid.vercel.app" }],
+  creator: "Kaushal Baid",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "48x48" },
+      { url: "/icon-192.png", type: "image/png", sizes: "192x192" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
+    apple: [
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
+  },
   keywords: [
     "Kaushal Baid",
     "Software Engineer",
@@ -48,12 +63,43 @@ export const metadata: Metadata = {
   },
 };
 
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      name: "Kaushal Baid",
+      alternateName: ["Kaushal Baid Portfolio", "kaushalbaid"],
+      url: "https://kaushalbaid.vercel.app/",
+    },
+    {
+      "@type": "Person",
+      name: "Kaushal Baid",
+      url: "https://kaushalbaid.vercel.app/",
+      jobTitle: "Software Engineer",
+      worksFor: {
+        "@type": "Organization",
+        name: "Wells Fargo",
+      },
+      sameAs: [
+        "https://github.com/kaushal168",
+        "https://www.linkedin.com/in/kaushal-baid-16010708/",
+        "https://instagram.com/kaushal168",
+      ],
+    },
+  ],
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" suppressHydrationWarning className="scroll-smooth">
       <body className={`${inter.variable} ${lora.variable} font-heading min-h-screen flex flex-col bg-background text-foreground`}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        />
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
           <Header />
           <HashScrollRestorer />

@@ -8,6 +8,23 @@ export const metadata: Metadata = {
   title: "Writings",
   description:
     "Thoughts on building scalable backend systems, agentic AI workflows, and UI/UX engineering.",
+  alternates: {
+    canonical: "/blog",
+  },
+  openGraph: {
+    type: "website",
+    url: "https://kaushalbaid.vercel.app/blog",
+    siteName: "Kaushal Baid",
+    title: "Writings | Kaushal Baid",
+    description:
+      "Thoughts on building scalable backend systems, agentic AI workflows, and UI/UX engineering.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Writings | Kaushal Baid",
+    description:
+      "Thoughts on building scalable backend systems, agentic AI workflows, and UI/UX engineering.",
+  },
 };
 
 interface PostSummary {

@@ -52,8 +52,13 @@ export async function generateMetadata({
   return {
     title: post.title,
     description,
+    alternates: {
+      canonical: `/blog/${slug}`,
+    },
     openGraph: {
       type: "article",
+      url: `https://kaushalbaid.vercel.app/blog/${slug}`,
+      siteName: "Kaushal Baid",
       title: post.title,
       description,
       publishedTime: post.publishedAt,
