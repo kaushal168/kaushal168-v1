@@ -59,8 +59,8 @@ export const projects: Project[] = [
     id: "job-hunter-ai",
     title: "Autonomous AI Job Search Automation Pipeline",
     description:
-      "Automated, serverless CI/CD pipeline built with Python and GitHub Actions that scrapes LinkedIn job boards with stateful deduplication and evaluates role fit via Gemini structured outputs. Uses self-healing Tectonic LaTeX builds to compile tailored ATS-optimized PDFs and dispatches them via SMTP.",
-    tags: ["Python", "Gemini", "FastAPI", "GitHub Actions", "LaTeX"],
+      "Scheduled, serverless pipeline built with Python and GitHub Actions that ingests LinkedIn job board feeds with stateful deduplication and evaluates role fit via Gemini Pydantic structured outputs. Uses self-healing Tectonic LaTeX builds with a PyMuPDF 1-page cover letter guardrail to compile tailored ATS-optimized PDFs and dispatch them with run digests via SMTP.",
+    tags: ["Python", "Gemini", "Pydantic", "GitHub Actions", "Tectonic", "LaTeX"],
     categories: ["AI / ML", "Backend"],
     githubUrl: "https://github.com/kaushal168/job-hunter-ai",
   },
