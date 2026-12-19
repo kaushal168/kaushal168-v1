@@ -26,8 +26,8 @@ export const projects: Project[] = [
     id: "cinefind",
     title: "CineFind: Multi-Region Letterboxd OTT Stream Finder",
     description:
-      "Full-stack web application that resolves real-time OTT availability across 6 countries for Letterboxd lists, watchlists, and diaries. Features chunked parallel TMDB API enrichment, dual-watchlist intersection for group viewing, keyboard-driven Command Palette (⌘K), and a two-tier caching layer combining Upstash Redis rate-limiting with Turso SQLite at the edge.",
-    tags: ["Next.js", "TypeScript", "Upstash Redis", "Turso SQLite", "Cheerio", "Tailwind CSS"],
+      "Full-stack app and hosted stateless MCP server resolving real-time OTT availability across 6 countries for Letterboxd watchlists, lists, and Watch Party overlaps. Combines chunked parallel TMDB enrichment, a ⌘K command palette, and two-tier Upstash Redis caching/rate-limiting with 15-day Turso SQLite persistence.",
+    tags: ["Next.js", "TypeScript", "MCP", "Upstash Redis", "Turso SQLite", "Cheerio"],
     categories: ["Full-Stack", "Backend"],
     featured: true,
     liveUrl: "https://cinefind-ott.vercel.app/",
