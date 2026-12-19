@@ -35,14 +35,25 @@ export const projects: Project[] = [
   },
   {
     id: "liquidity-trend-predictor",
-    title: "Liquidity Trend Predictor: LSTM + Temporal Attention",
+    title: "Liquidity Trend Predictor: PyTorch LSTM + Temporal Attention",
     description:
-      "Deep learning liquidity forecasting engine using an LSTM architecture with Temporal Attention and P10-P90 quantile risk bands. Packaged with ONNX Runtime inference serving, a FastAPI dashboard, and Docker for low-latency time-series forecasting.",
-    tags: ["Python", "TensorFlow", "ONNX Runtime", "FastAPI", "Docker"],
+      "Multivariate PyTorch Attention-LSTM forecasting engine predicting 14-day liquidity trajectories and monotonic P10-P90 quantile risk bands. Validated via leakage-free 5-fold walk-forward backtesting (69.21% directional accuracy, +6.56% RMSE / +9.38% MAE lift vs. naive persistence, 0.00% quantile crossing) and served via FastAPI + ONNX Runtime (0.21ms p50 CPU latency, 6.03x speedup over PyTorch eager).",
+    tags: ["Python", "PyTorch", "ONNX Runtime", "FastAPI", "Docker"],
     categories: ["AI / ML", "Backend"],
     featured: true,
     liveUrl: "https://liquidity-trend-predictor.onrender.com",
     githubUrl: "https://github.com/kaushal168/liquidity_trend_predictor",
+  },
+  {
+    id: "market-sentiment-llm",
+    title: "Market Sentiment & Ticker ADK Microservice",
+    description:
+      "Eval-driven financial news classification microservice built with Google ADK, Gemini 3.5 Flash-Lite, FastAPI, and Docker to enforce strict Pydantic v2 JSON schemas (sentiment, confidence, entities, tickers, and exchange disambiguation). Backed by a 60-sample golden eval harness (1.00 Macro F1, 100% schema adherence, 1.05s p95 latency, $0.37/1k calls), 429/5xx backoff retries, and a GitHub Actions CI regression gate.",
+    tags: ["Python", "Google ADK", "Gemini 3.5", "FastAPI", "Pydantic", "Docker", "GitHub Actions"],
+    categories: ["AI / ML", "Backend"],
+    featured: true,
+    liveUrl: "https://market-sentiment-llm.onrender.com",
+    githubUrl: "https://github.com/kaushal168/market-sentiment-llm",
   },
   {
     id: "job-hunter-ai",
@@ -51,7 +62,6 @@ export const projects: Project[] = [
       "Automated, serverless CI/CD pipeline built with Python and GitHub Actions that scrapes LinkedIn job boards with stateful deduplication and evaluates role fit via Gemini structured outputs. Uses self-healing Tectonic LaTeX builds to compile tailored ATS-optimized PDFs and dispatches them via SMTP.",
     tags: ["Python", "Gemini", "FastAPI", "GitHub Actions", "LaTeX"],
     categories: ["AI / ML", "Backend"],
-    featured: true,
     githubUrl: "https://github.com/kaushal168/job-hunter-ai",
   },
   {
@@ -63,15 +73,6 @@ export const projects: Project[] = [
     categories: ["Full-Stack", "Mobile"],
     liveUrl: "https://manifestation-orbit.vercel.app/",
     githubUrl: "https://github.com/kaushal168/shared-friends-bucket-list-tracker",
-  },
-  {
-    id: "market-sentiment-llm",
-    title: "Stock Analyst AI Microservice",
-    description:
-      "Zero-to-n auto-scaling AI microservice on Google Cloud Run built with Google Agent Development Kit (ADK) to transform unstructured financial news into strictly validated Pydantic JSON schemas. Delivers real-time entity extraction, ticker resolution, polarity metrics, and confidence-scored trading signals for algorithmic investment pipelines.",
-    tags: ["Python", "Google ADK", "Gemini 2.5", "Cloud Run"],
-    categories: ["AI / ML", "Backend"],
-    githubUrl: "https://github.com/kaushal168/market-sentiment-llm",
   },
   {
     id: "obstacle-detection",
